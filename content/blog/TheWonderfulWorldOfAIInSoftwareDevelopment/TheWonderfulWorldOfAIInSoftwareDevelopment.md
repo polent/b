@@ -21,7 +21,7 @@ Imagine we live in a world where software is developed entirely by Artificial In
 
 Why should we burden our up-and-coming talent with the basics of software development? Instead, let’s offer them crash courses in _“[AI Operation for Dummies](/blog/IsAIRottingOurProgrammingBrainsorFreeingUs/).”_ After all, AI can do it all, right? And if it doesn’t… well, tough luck. The algorithms will get better eventually. Or so we hope.
 
-But wait. What happens when these _“AI operators”_ don’t understand the implications of what they’re deploying? Will they even know how to spot the cracks forming in the digital foundation? Or will they simply shrug and reboot their favorite AI tool?
+But wait. What happens when these [freshly certified _“AI operators”_](/blog/TheGreatAICertificateInflationOnLinkedIn/) don’t understand the implications of what they’re deploying? Will they even know how to spot the cracks forming in the digital foundation? Or will they simply shrug and reboot their favorite AI tool?
 
 ### Production-Ready AI Software
 

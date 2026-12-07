@@ -36,7 +36,7 @@ Relying on raw model output creates [false confidence](/blog/TheHiddenCostOfVibe
 
 ## Grounded Delivery Beats Model Hype
 
-Buying the newest model tier does not solve architecture problems. It does not replace talking directly with people.
+Buying the newest model tier or collecting [AI executive certificates](/blog/TheGreatAICertificateInflationOnLinkedIn/) does not solve architecture problems. It does not replace talking directly with people.
 
 Use automation for repetitive pipeline steps. Keep your delivery pipelines clean with automated linting and sanity tests. Leave architectural direction, scope defense, and final system reviews to experienced engineers.
 

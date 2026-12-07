@@ -74,7 +74,7 @@ If developers stop writing code from scratch, core skills vanish. They lose the 
 
 This is the real split in five years:
 
-1. Prompt operators who trigger agents and hope the output runs.
+1. Prompt operators who trigger agents, collect [click-through AI badges](/blog/TheGreatAICertificateInflationOnLinkedIn/), and hope the output runs.
 2. Real builders who understand core systems and treat AI as an amplifier.
 
 When an outage hits production, a prompt operator cannot fix the race condition. You need someone who can read network waterfalls, debug runtime memory, and explain architectural decisions.
@@ -93,6 +93,7 @@ This is the part that matters most. Not the hype. Not the promised autonomy. The
 
 ## Related reading
 
+* [The Great AI Certificate Inflation on LinkedIn](/blog/TheGreatAICertificateInflationOnLinkedIn/)
 * [The Missing AI Payoff Outside Big Tech](/blog/TheMissingAIPayoffOutsideBigTech/)
 * [The Myth of the Code Reader: Why AI Agents Are the Better Senior Engineers](/blog/TheMythOfTheCodeReaderWhyAIAgentsAreTheBetterSeniorEngineers/)
 * [Why AI Is Making Frontend Average](/blog/WhyAIIsMakingFrontendAverage/)

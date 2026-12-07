@@ -98,6 +98,7 @@ I enjoy the new way of working. I also keep baking my own bread and fixing thing
 
 ## Further Reading and References
 
+* [The Great AI Certificate Inflation on LinkedIn](/blog/TheGreatAICertificateInflationOnLinkedIn/): Why click-through AI badges do not replace real engineering fundamentals and working software.
 * [The Missing AI Payoff Outside Big Tech](/blog/TheMissingAIPayoffOutsideBigTech/): Why buying tokens turns into pure overhead without human judgment and grounded delivery.
 * [Engineering Excellence or Brain Rot? The AI Development Paradox](/blog/IsAIRottingOurProgrammingBrainsorFreeingUs/): My earlier take on the same question, with lessons from legacy code and greenfield work.
 * [The Hidden Cost of Vibe Coding and AI Agents](/blog/TheHiddenCostOfVibeCodingAndAIAgents/): Why "it works" is not the same as "it is good".

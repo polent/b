@@ -21,7 +21,7 @@ We need to talk about the real price of this speed. It is not just about writing
 
 ## What changed with AI coding agents
 
-Before, we had "Copilots". They suggested a line or a block. Now we have "Agents". They can create whole projects. They can run terminal commands. They can "fix" bugs themselves. The barrier to entry is gone. Even people who never learned how a browser works can now build a web app. This is great for ideas. But it is dangerous for systems that need to stay alive for years.
+Before, we had "Copilots". They suggested a line or a block. Now we have "Agents". They can create whole projects. They can run terminal commands. They can "fix" bugs themselves. The barrier to entry is gone. Even people who never learned how a browser works can now build a web app and call themselves [certified AI experts](/blog/TheGreatAICertificateInflationOnLinkedIn/). This is great for ideas. But it is dangerous for systems that need to stay alive for years.
 
 ## The myth of "Agent Only" code
 

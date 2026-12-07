@@ -76,7 +76,7 @@ Keep merges and UI checks strictly human. Every pull request needs a human owner
 
 Protect your team and talk directly with people. Make clear to stakeholders that fast code generation does not erase review time, testing, or NFRs. If they want more scope on the same timeline, you push back other features or sell additional manpower.
 
-Software engineering was never about typing faster. It is about owning what runs in production.
+Software engineering was never about typing faster or collecting [AI certificates on LinkedIn](/blog/TheGreatAICertificateInflationOnLinkedIn/). It is about owning what runs in production.
 
 [^1]: Deloitte Consulting (2005) via ZDNet, *Study: Outsourcing falls from favor*: [zdnet.com](https://www.zdnet.com/article/study-outsourcing-falls-from-favor/)
 [^2]: CNET (2003), *Dell drops some tech calls to India*: [cnet.com](https://www.cnet.com/culture/dell-drops-some-tech-calls-to-india/)

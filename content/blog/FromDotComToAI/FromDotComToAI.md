@@ -128,7 +128,7 @@ The dot-com bubble taught us to ground tech excitement in reality. In AI, this m
 - **Responsible Investment:** Put money into AI projects that promise sustainable growth and clearly understand their market and the problems they want to solve.
 - **Ethical Considerations:** Keep ethics at the front. Make sure AI improves human capabilities and welfare and does not harm them.
 - **Client Needs and Values:** Align AI development with the real needs and values of clients. Make sure the technology adds real value to their lives and businesses.
-- **[Don't trust the Salesman](/blog/BeyondTheHypeCodingInPractice/):** The fancier and more promising the sales pitch, the more you should step back.
+- **[Don't trust the Salesman](/blog/BeyondTheHypeCodingInPractice/):** The fancier and more promising the sales pitch, whether it is an AI platform or a [shiny AI certificate](/blog/TheGreatAICertificateInflationOnLinkedIn/), the more you should step back.
 
 The AI boom needs a focus on sustainability, client-centric solutions and responsible innovation. With that focus, AI can help build a future that is technologically advanced, socially responsible and environmentally sustainable. This balanced approach uses the full potential of AI and avoids the pitfalls of earlier tech upheavals.
 
